@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.card { @apply rounded-2xl border bg-white shadow-sm; }
+.card-header { @apply p-4 border-b; }
+.card-title { @apply text-lg font-semibold; }
+.card-content { @apply p-4; }
+.btn { @apply inline-flex items-center gap-2 rounded-md border px-3 py-2 text-sm font-medium shadow-sm bg-white hover:bg-gray-50; }
+.btn-secondary { @apply bg-gray-100 hover:bg-gray-200; }
+.btn-danger { @apply bg-red-600 text-white hover:bg-red-700 border-red-700; }
+.input { @apply w-full rounded-md border px-3 py-2 text-sm; }
+.label { @apply block text-sm font-medium mb-1; }
+.textarea { @apply w-full rounded-md border px-3 py-2 text-sm min-h-[80px]; }
+.table { @apply w-full text-sm; }
+.table th { @apply text-left font-medium text-gray-600; }
+.table td, .table th { @apply px-3 py-2 border-b; }
+.select { @apply w-full rounded-md border px-3 py-2 text-sm bg-white; }
+.dialog-overlay { @apply fixed inset-0 bg-black/30; }
+.dialog-content { @apply fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-xl shadow-lg w-[min(92vw,560px)] p-4; }
